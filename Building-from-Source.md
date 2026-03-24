@@ -117,19 +117,3 @@ aurora-media-player/
 │   └── snapcraft.yaml        # Snap packaging
 └── Cargo.toml
 ```
-
----
-
-## Snap Build
-
-To build the snap package locally:
-
-```bash
-sudo snap install snapcraft --classic
-snapcraft
-```
-
-This produces an `.snap` file you can install with:
-```bash
-sudo snap install --dangerous aurora-media-player_*.snap
-```
